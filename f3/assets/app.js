@@ -116,7 +116,7 @@
 
   window.speak = function (text) { fallbackSpeak(text); };
 
-  /* ---------- 3. 原书罗马音显示开关（默认隐藏，主体为带元音阿拉伯文） ---------- */
+  /* ---------- 3. 罗马音显示开关（默认隐藏，主体为带元音阿拉伯文） ---------- */
   var ROMAN_KEY = 'ca.showRoman';
   window.toggleRoman = function () {
     var on = !document.body.classList.contains('show-roman');
